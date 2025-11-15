@@ -36,5 +36,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/angelenelm/Animal-Crossing-VSCode-Icon-Theme.git"
+  },
+  "devDependencies": {
+    "vsce": "^2.15.0"
   }
 }
